@@ -18,6 +18,35 @@ A guide from Github
 
 https://guides.github.com/introduction/flow/
 
+# Before Your First Commit
+Before committing for the first time your email address should be set to your
+schools email address.
+
+```
+git config user.email "email@pdx.edu"
+git config user.email
+```
+The second line confirms that you have set your email. This will be used when you sign your
+commits.
+
+Similarly your name should also be set as your real name.
+
+```
+git config user.name "My Name"
+git config user.name
+```
+
+To set these globally add the `--global` flag to the above commands.
+
+```
+git config --global user.email "email@pdx.edu"
+git config --global user.name "My Name"
+```
+
+Global settings are the default if your repository settings are not
+set. You may not wish this default to be your schools email if you
+are also committing to other open source projects.
+
 # Commits
 For committing code, please use a well formatted git commit message.
 
