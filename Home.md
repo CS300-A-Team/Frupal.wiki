@@ -108,3 +108,11 @@ To keep your branch up with your master you'll have to rebase:
 git checkout mynewfeature
 git rebase master
 ```
+
+To push the new branch to the remote repository for the first time:
+
+```
+git push -u origin
+```
+
+After doing this the first time the tracking is set up so subsequent pushes can follow the normal flow.
