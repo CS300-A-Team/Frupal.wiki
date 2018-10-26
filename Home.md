@@ -23,4 +23,5 @@ Signed-off by Author <authorsemail@domain.com>
 ```
 
 After committing one or more changes, push them to your remote repository on GitHub:
+
 `git push`
