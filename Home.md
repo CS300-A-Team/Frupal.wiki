@@ -10,6 +10,14 @@ repository before making commits here.
 
 https://blog.algolia.com/master-git-rebase/
 
+The official Git documentation:
+
+https://git-scm.com/book/en/v2/
+
+A guide from Github
+
+https://guides.github.com/introduction/flow/
+
 # Commits
 For committing code, please use a well formatted git commit message.
 
