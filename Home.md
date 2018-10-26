@@ -2,6 +2,7 @@ Welcome to the Frupal wiki!
 
 Here we'll try to add useful information for working with this project.
 
+# Commits
 For committing code, please use a well formatted git commit message.
 
 ```
@@ -25,3 +26,27 @@ Signed-off by Author <authorsemail@domain.com>
 After committing one or more changes, push them to your remote repository on GitHub:
 
 `git push`
+
+# Branching
+You can also create branches to work on if you want to work on two separate features.
+
+```
+git branch mynewfeature
+git checkout mynewfeature
+```
+
+Any changes you make will be on this branch. To switch back to the master branch:
+
+```
+git checkout master
+```
+
+Your changes will still be on `mynewfeature`, and you can pull the master branch to keep it synced with
+everyone else.
+
+To keep your branch up with your master you'll have to rebase:
+
+```
+git checkout mynewfeature
+git rebase master
+```
