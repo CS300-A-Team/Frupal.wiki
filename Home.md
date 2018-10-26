@@ -82,6 +82,20 @@ create a new pull request. This will trigger a code review where at least one ot
 must review the code and give their okay before merging the changes into master.
 
 # Commits
+## The Commit Philosophy
+A good commit should fix or implement only one thing. This allows for easy root causing of bugs, and possibly
+reverting the bad commit. This also allows others to see your progress as you go along, and when multiple
+people are working together on a feature they won't get surprised by a commit that changes everything. This
+will also save yourself headaches when you go to sync with other changes as others may have changed files you
+are working on too, and avoid having to resolve a lot of merge conflicts.
+
+Another benefit is it makes it clear what each code change was intended to do. Rather than a commit that says
+`fixed everything`, you get messages of `fixed divide by zero`, `fixed character dying when going up two squares in a row`, and it is clear that these are not related issues, and the code changes in the file are only related to
+the issue at hand. This also helps with code review so the reviewer can understand what your fix is and what it
+is fixing.
+
+## Formatting
+
 For committing code, please use a well formatted git commit message.
 
 ```
