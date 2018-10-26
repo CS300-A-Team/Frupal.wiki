@@ -19,7 +19,7 @@ A guide from Github
 https://guides.github.com/introduction/flow/
 
 # Before Your First Commit
-# Cloning the Repository
+## Cloning the Repository
 To clone this repository simply do
 ```
 git clone git@github.com:CS300-A-Team/Frupal.git
