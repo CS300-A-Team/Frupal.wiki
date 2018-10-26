@@ -60,6 +60,27 @@ Global settings are the default if your repository settings are not
 set. You may not wish this default to be your schools email if you
 are also committing to other open source projects.
 
+# Work flow
+How the work flow goes
+1. Clone this repository
+2. Create a branch
+3. Push branch to this repository
+4. Do work on your branch
+5. Push changes to branch to the repository
+6. Submit a merge request
+7. Wait for code to be reviewed, then merged
+
+The master branch is locked down, this should only have completed work merged into it.
+
+Branches should be named something that is descriptive, such as, `character_model`,
+or `game_controller_endofgame`. These names let us know what feature is being worked on.
+People can choose to test code by checking out a different branch, or creating a new branch
+in which they pull in multiple branches of work to see how things work together.
+
+Once a feature is complete, then push the completed work to the remote repository and
+create a new pull request. This will trigger a code review where at least one other person
+must review the code and give their okay before merging the changes into master.
+
 # Commits
 For committing code, please use a well formatted git commit message.
 
