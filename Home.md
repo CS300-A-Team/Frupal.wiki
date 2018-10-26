@@ -19,6 +19,19 @@ A guide from Github
 https://guides.github.com/introduction/flow/
 
 # Before Your First Commit
+# Cloning the Repository
+To clone this repository simply do
+```
+git clone git@github.com:CS300-A-Team/Frupal.git
+```
+
+This will create a new directory called `Frupal` and pull the code into it.
+
+From here it may be good to setup a branch to work on that you can push to and publish
+for others to see your work while not committing to the master branch. The idea is that
+the master branch should be deployable at any time, in other words, don't break master.
+
+## User Settings, Name and Email
 Before committing for the first time your email address should be set to your
 schools email address.
 
