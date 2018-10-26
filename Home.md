@@ -2,6 +2,14 @@ Welcome to the Frupal wiki!
 
 Here we'll try to add useful information for working with this project.
 
+# Git Basics, Where to Start
+
+This is a pretty good rundown of the basic Git workflow for managing the repository on your side.
+I'd recommend creating a branch and experimenting with pushing and pulling, or even in a separate
+repository before making commits here.
+
+https://blog.algolia.com/master-git-rebase/
+
 # Commits
 For committing code, please use a well formatted git commit message.
 
