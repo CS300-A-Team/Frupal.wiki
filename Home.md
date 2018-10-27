@@ -2,6 +2,9 @@ Welcome to the Frupal wiki!
 
 Here we'll try to add useful information for working with this project.
 
+If you run into errors the easiest way for any of us to help is to have you copy and paste the error into
+https://hastebin.com/about.md and then share the link with us.
+
 # Git Basics, Where to Start
 
 This is a pretty good rundown of the basic Git workflow for managing the repository on your side.
