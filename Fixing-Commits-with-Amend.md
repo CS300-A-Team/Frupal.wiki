@@ -1,6 +1,10 @@
-At some point you may have made a bunch of commits that ended up being reverted, or are just fixing errors from the previous commit you did that you didn't notice until after you committed.
+At some point you'll probably have done a commit and then realize that you forgot to add a file that should have
+been added, or perhaps you forgot to sign the last commit. There's nothing to fear, amend is here.
 
-Depending on which situation it is there are different ways to deal with it.
+An important consideration, though, is that when you change a commit you change the SHA-1 that the commit is, which 
+has further implications. In our project this shouldn't be much of an issue, but it can be annoying to deal with if 
+you have already pushed this work to the remote repository and others have started working on things based on this
+commit. Just let others know what you attend to do. If you have questions, ask David.
 
 # Amending A Commit
 If you notice after making a commit that you forgot to include a file, or that you perhaps forgot to sign your commit, there is an easy fix that doesn't require an interactive rebase, you can simply amend the commit.
