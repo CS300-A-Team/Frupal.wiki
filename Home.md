@@ -143,9 +143,11 @@ git checkout master
 Your changes will still be on `mynewfeature`, and you can pull the master branch to keep it synced with
 everyone else.
 
-To keep your branch up with your master you'll have to rebase:
+To keep your branch synced up with your master you'll have to rebase your branch after every sync with the master:
 
 ```
+git checkout master
+git pull
 git checkout mynewfeature
 git rebase master
 ```
