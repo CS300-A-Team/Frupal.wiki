@@ -30,6 +30,13 @@ git clone git@github.com:CS300-A-Team/Frupal.git
 
 This will create a new directory called `Frupal` and pull the code into it.
 
+If you get an SSH error, it may be  that you do not have SSH keys setup with Github yet. If this is
+the case you can also use Https:
+
+```
+git clone https://github.com/CS300-A-Team/Frupal.git
+```
+
 From here it may be good to setup a branch to work on that you can push to and publish
 for others to see your work while not committing to the master branch. The idea is that
 the master branch should be deployable at any time, in other words, don't break master.
