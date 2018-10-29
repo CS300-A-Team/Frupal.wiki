@@ -131,7 +131,7 @@ After committing one or more changes, push them to your remote repository on Git
 `git push`
 
 # Branching
-Branching is at the heart of the workflow. Often you may here these called feature branches, which is an apt name, but longer to type on the command line. Branching allows you to do work on a feature without changing the
+Branching is at the heart of the workflow. Often you may hear these called feature branches, which is an apt name, but longer to type on the command line. Branching allows you to do work on a feature without changing the
 current master branch. Others can see your work, contribute to the feature, and review code before merging to master. This helps to keep the master branch clean and deployable at any time.
 
 You can also create branches to work on if you want to work on two separate features.
